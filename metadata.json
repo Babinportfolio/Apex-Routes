@@ -1,0 +1,6 @@
+{
+  "name": "Apex Routes",
+  "description": "Premium luxury travel experiences across South India, including Tamil Nadu, Kerala, Karnataka & beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
